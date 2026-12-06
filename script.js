@@ -17,7 +17,7 @@ window.addEventListener('scroll', setActive, { passive: true });
 setActive();
 
 // Typing effect (edit the roles below)
-const roles = ['Sofware Developer.', 'Web Developer.', 'Freelancer.'];
+const roles = ['Software Developer.', 'Web Developer.', 'Freelancer.'];
 const typingEl = document.getElementById('typing');
 let r = 0, c = 0, deleting = false;
 function type() {
